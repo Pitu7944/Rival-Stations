@@ -108,11 +108,14 @@ namespace RivalStations
 
         public void Stop()
         {
+            if (!Running) return;
             Running = false;
             try { _listener?.Stop(); } catch { }
             foreach (var s in _sessions.Values) s.Disconnect("server-shutdown");
             SaveState();
-            Log.Info("station server stopped");
+            Log.Info("station server stopped — quitting game process");
+            // server mode = headless instance; exit the whole game exe
+            UnityEngine.Application.Quit();
         }
 
         // ---------------------------------------------------------------- accept
