@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModManifest>
+  <ID>rival-stations</ID>
+  <Name>Rival Stations</Name>
+  <Author>PS Rival Crew</Author>
+  <ModVersion>0.1.0</ModVersion>
+  <Description>Competitive rival shops on one shared station. Connect to a Station Server to fight over the same customers, market and supply. 2-8 players. Unofficial fan project, not affiliated with Questing Goose Studio or tinyBuild.</Description>
+  <GameVersions>
+    <Version>0.46D</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>RivalStations.dll</Assembly>
+  </Assemblies>
+  <Capabilities>
+    <Capability>network</Capability>
+    <Capability>steam</Capability>
+    <Capability>steam-auth</Capability>
+    <Capability>threads</Capability>
+    <Capability>files</Capability>
+  </Capabilities>
+</ModManifest>
